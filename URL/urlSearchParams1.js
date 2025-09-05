@@ -1,0 +1,12 @@
+const {URL, URLSearchParams} = require('url')
+
+const myURL = new URL('https://example.com/?name=Kai&age=30');
+const params = new URLSearchParams(myURL.search)
+
+//Get a parameter
+console.log(params.get('name'))
+
+//Add a parameter
+params.append('city', 'Gorakhpur');
+params.delete('age');
+console.log(params.toString());
